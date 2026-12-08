@@ -1,0 +1,1 @@
+# ichiro.github.io
